@@ -1,0 +1,1031 @@
+[
+ {
+  "texto": "Essa",
+  "inicio": 0.08,
+  "fim": 0.445,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "isca",
+  "inicio": 0.445,
+  "fim": 0.81,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "não",
+  "inicio": 0.81,
+  "fim": 1.109,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "nada.",
+  "inicio": 1.109,
+  "fim": 1.474,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Ela",
+  "inicio": 1.673,
+  "fim": 1.971,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "grita.",
+  "inicio": 1.971,
+  "fim": 2.403,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "E",
+  "inicio": 2.602,
+  "fim": 2.768,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "o",
+  "inicio": 2.768,
+  "fim": 2.933,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "peixe",
+  "inicio": 2.933,
+  "fim": 3.365,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "escuta.",
+  "inicio": 3.365,
+  "fim": 3.862,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "O",
+  "inicio": 4.392,
+  "fim": 4.542,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "segredo",
+  "inicio": 4.542,
+  "fim": 5.052,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "tá",
+  "inicio": 5.052,
+  "fim": 5.262,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "na",
+  "inicio": 5.262,
+  "fim": 5.472,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "boca.",
+  "inicio": 5.472,
+  "fim": 5.802,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Ela",
+  "inicio": 5.983,
+  "fim": 6.253,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "é",
+  "inicio": 6.253,
+  "fim": 6.403,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "côncava:",
+  "inicio": 6.403,
+  "fim": 6.913,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "a",
+  "inicio": 7.003,
+  "fim": 7.153,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "cada",
+  "inicio": 7.153,
+  "fim": 7.484,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "toque,",
+  "inicio": 7.484,
+  "fim": 7.874,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "prende",
+  "inicio": 7.964,
+  "fim": 8.414,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "água",
+  "inicio": 8.414,
+  "fim": 8.744,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 8.744,
+  "fim": 8.895,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "joga",
+  "inicio": 8.895,
+  "fim": 9.225,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pra",
+  "inicio": 9.225,
+  "fim": 9.495,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "frente.",
+  "inicio": 9.495,
+  "fim": 9.945,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Daí",
+  "inicio": 10.455,
+  "fim": 10.685,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vem",
+  "inicio": 10.685,
+  "fim": 10.915,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "o",
+  "inicio": 10.915,
+  "fim": 11.043,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ploc,",
+  "inicio": 11.043,
+  "fim": 11.324,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "o",
+  "inicio": 11.401,
+  "fim": 11.529,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "espirro",
+  "inicio": 11.529,
+  "fim": 11.963,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 11.963,
+  "fim": 12.091,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "as",
+  "inicio": 12.091,
+  "fim": 12.27,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "bolhas,",
+  "inicio": 12.27,
+  "fim": 12.653,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "que",
+  "inicio": 12.73,
+  "fim": 12.96,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "lembram",
+  "inicio": 12.96,
+  "fim": 13.394,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um",
+  "inicio": 13.394,
+  "fim": 13.573,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "peixinho",
+  "inicio": 13.573,
+  "fim": 14.059,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "em",
+  "inicio": 14.059,
+  "fim": 14.238,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "apuros",
+  "inicio": 14.238,
+  "fim": 14.621,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "na",
+  "inicio": 14.621,
+  "fim": 14.8,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "superfície.",
+  "inicio": 14.8,
+  "fim": 15.388,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Lá",
+  "inicio": 15.871,
+  "fim": 16.062,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "embaixo,",
+  "inicio": 16.062,
+  "fim": 16.526,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "o",
+  "inicio": 16.607,
+  "fim": 16.744,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "peixe",
+  "inicio": 16.744,
+  "fim": 17.098,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "percebe",
+  "inicio": 17.098,
+  "fim": 17.562,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "isso",
+  "inicio": 17.562,
+  "fim": 17.862,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 17.862,
+  "fim": 18.052,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "dois",
+  "inicio": 18.052,
+  "fim": 18.352,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "jeitos.",
+  "inicio": 18.352,
+  "fim": 18.761,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Pelo",
+  "inicio": 18.925,
+  "fim": 19.225,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ouvido,",
+  "inicio": 19.225,
+  "fim": 19.634,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "que",
+  "inicio": 19.716,
+  "fim": 19.961,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "capta",
+  "inicio": 19.961,
+  "fim": 20.316,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "melhor",
+  "inicio": 20.316,
+  "fim": 20.725,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "os",
+  "inicio": 20.725,
+  "fim": 20.915,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sons",
+  "inicio": 20.915,
+  "fim": 21.215,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "graves…",
+  "inicio": 21.215,
+  "fim": 21.624,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "…e",
+  "inicio": 22.118,
+  "fim": 22.228,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pela",
+  "inicio": 22.228,
+  "fim": 22.469,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "linha",
+  "inicio": 22.469,
+  "fim": 22.754,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "lateral,",
+  "inicio": 22.754,
+  "fim": 23.127,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "um",
+  "inicio": 23.193,
+  "fim": 23.346,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sensor",
+  "inicio": 23.346,
+  "fim": 23.675,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ao",
+  "inicio": 23.675,
+  "fim": 23.829,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "longo",
+  "inicio": 23.829,
+  "fim": 24.114,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "do",
+  "inicio": 24.114,
+  "fim": 24.267,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "corpo",
+  "inicio": 24.267,
+  "fim": 24.552,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "que",
+  "inicio": 24.552,
+  "fim": 24.75,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sente",
+  "inicio": 24.75,
+  "fim": 25.035,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "o",
+  "inicio": 25.035,
+  "fim": 25.144,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "movimento",
+  "inicio": 25.144,
+  "fim": 25.605,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "da",
+  "inicio": 25.605,
+  "fim": 25.759,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "água.",
+  "inicio": 25.759,
+  "fim": 26.0,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Como",
+  "inicio": 26.461,
+  "fim": 26.763,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "usar:",
+  "inicio": 26.763,
+  "fim": 27.064,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "toque",
+  "inicio": 27.146,
+  "fim": 27.502,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "curto",
+  "inicio": 27.502,
+  "fim": 27.858,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "na",
+  "inicio": 27.858,
+  "fim": 28.049,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vara,",
+  "inicio": 28.049,
+  "fim": 28.351,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "ploc…",
+  "inicio": 28.433,
+  "fim": 28.734,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "e",
+  "inicio": 28.898,
+  "fim": 29.035,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pausa.",
+  "inicio": 29.035,
+  "fim": 29.391,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "O",
+  "inicio": 29.555,
+  "fim": 29.692,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ataque",
+  "inicio": 29.692,
+  "fim": 30.103,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "costuma",
+  "inicio": 30.103,
+  "fim": 30.568,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vir",
+  "inicio": 30.568,
+  "fim": 30.815,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "justamente",
+  "inicio": 30.815,
+  "fim": 31.444,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "na",
+  "inicio": 31.444,
+  "fim": 31.636,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pausa.",
+  "inicio": 31.636,
+  "fim": 31.992,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "E",
+  "inicio": 32.486,
+  "fim": 32.609,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "o",
+  "inicio": 32.609,
+  "fim": 32.731,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "erro",
+  "inicio": 32.731,
+  "fim": 33.001,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "número",
+  "inicio": 33.001,
+  "fim": 33.369,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um:",
+  "inicio": 33.369,
+  "fim": 33.54,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "ver",
+  "inicio": 33.614,
+  "fim": 33.834,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "a",
+  "inicio": 33.834,
+  "fim": 33.957,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "explosão",
+  "inicio": 33.957,
+  "fim": 34.423,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 34.423,
+  "fim": 34.545,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "fisgar",
+  "inicio": 34.545,
+  "fim": 34.913,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "na",
+  "inicio": 34.913,
+  "fim": 35.084,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "hora.",
+  "inicio": 35.084,
+  "fim": 35.354,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Espera",
+  "inicio": 35.501,
+  "fim": 35.869,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um",
+  "inicio": 35.869,
+  "fim": 36.04,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ou",
+  "inicio": 36.04,
+  "fim": 36.212,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "dois",
+  "inicio": 36.212,
+  "fim": 36.481,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "segundos,",
+  "inicio": 36.481,
+  "fim": 36.947,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "sente",
+  "inicio": 37.021,
+  "fim": 37.339,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "o",
+  "inicio": 37.339,
+  "fim": 37.462,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "peso…",
+  "inicio": 37.462,
+  "fim": 37.731,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "e",
+  "inicio": 37.879,
+  "fim": 38.001,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "aí",
+  "inicio": 38.001,
+  "fim": 38.173,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "sim.",
+  "inicio": 38.173,
+  "fim": 38.393,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "É",
+  "inicio": 38.87,
+  "fim": 38.992,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "clássica",
+  "inicio": 38.992,
+  "fim": 39.454,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pro",
+  "inicio": 39.454,
+  "fim": 39.672,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "tucunaré,",
+  "inicio": 39.672,
+  "fim": 40.134,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "no",
+  "inicio": 40.207,
+  "fim": 40.377,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "amanhecer",
+  "inicio": 40.377,
+  "fim": 40.888,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 40.888,
+  "fim": 41.009,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "no",
+  "inicio": 41.009,
+  "fim": 41.179,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "fim",
+  "inicio": 41.179,
+  "fim": 41.398,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 41.398,
+  "fim": 41.568,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "tarde,",
+  "inicio": 41.568,
+  "fim": 41.884,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "com",
+  "inicio": 41.957,
+  "fim": 42.176,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "água",
+  "inicio": 42.176,
+  "fim": 42.443,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "calma",
+  "inicio": 42.443,
+  "fim": 42.759,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "perto",
+  "inicio": 42.759,
+  "fim": 43.075,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 43.075,
+  "fim": 43.245,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "galhada",
+  "inicio": 43.245,
+  "fim": 43.658,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 43.658,
+  "fim": 43.78,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vegetação.",
+  "inicio": 43.78,
+  "fim": 44.29,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Fotografa",
+  "inicio": 44.766,
+  "fim": 45.336,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "rápido",
+  "inicio": 45.336,
+  "fim": 45.743,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 45.743,
+  "fim": 45.879,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "solta",
+  "inicio": 45.879,
+  "fim": 46.231,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "com",
+  "inicio": 46.231,
+  "fim": 46.475,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "cuidado.",
+  "inicio": 46.475,
+  "fim": 46.937,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Salva",
+  "inicio": 47.099,
+  "fim": 47.452,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "esse",
+  "inicio": 47.452,
+  "fim": 47.751,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "vídeo",
+  "inicio": 47.751,
+  "fim": 48.103,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "pra",
+  "inicio": 48.103,
+  "fim": 48.348,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "próxima",
+  "inicio": 48.348,
+  "fim": 48.809,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pescaria.",
+  "inicio": 48.809,
+  "fim": 49.324,
+  "enfase": false,
+  "quebra": true
+ }
+]

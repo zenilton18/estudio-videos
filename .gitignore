@@ -17,3 +17,4 @@ assets/music/*.wav
 # testes
 imagens/teste-ia/
 comparacao-vozes.mp3
+imagens/**/_descartes/

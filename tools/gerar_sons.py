@@ -226,11 +226,50 @@ def bonk():
     return norm(x * env(len(t(d)), 0.001, 1, 14), 0.8)
 
 
+def ploc():  # estalo da boca do popper: "bloop" grave + espirro
+    d = 0.45
+    tt = t(d)
+    corpo = sweep(420, 140, d) * env(len(tt), 0.001, 1, 14)
+    agua = lowpass(rng.normal(size=len(tt)), np.geomspace(5000, 700, len(tt))) * env(len(tt), 0.002, 1, 9)
+    return norm(0.9 * corpo + 0.6 * agua, 0.8)
+
+
+def splash():  # explosão na água (ataque)
+    d = 1.2
+    tt = t(d)
+    n = rng.normal(size=len(tt))
+    corpo = lowpass(n, np.geomspace(7000, 500, len(tt))) * env(len(tt), 0.003, 1, 4)
+    baque = sweep(160, 50, d) * env(len(tt), 0.002, 1, 10)
+    gotas = np.zeros(len(tt))
+    for _ in range(25):
+        p0 = int(rng.uniform(0.15, 1.0) * len(tt)) - 2000
+        g = sweep(rng.uniform(900, 2200), 400, 0.05) * env(int(0.05 * SR), 0.001, 1, 20)
+        gotas[max(0, p0): max(0, p0) + len(g)] += g[: len(gotas) - max(0, p0)] * rng.uniform(0.1, 0.3)
+    return norm(corpo + 0.8 * baque + gotas, 0.85)
+
+
+def agua():  # ambiente de água calma (loop)
+    d = 6.0
+    n = rng.normal(size=len(t(d)))
+    base = lowpass(n, 600) * 0.5
+    mod = 0.6 + 0.4 * np.sin(2 * np.pi * 0.3 * t(d))
+    return norm(base * mod, 0.4)
+
+
+def transicao_suave():  # "swoosh" suave para documentário
+    d = 0.9
+    n = rng.normal(size=len(t(d)))
+    cut = np.geomspace(300, 2500, len(n))
+    e = np.sin(np.linspace(0, np.pi, len(n))) ** 3
+    return norm(lowpass(n, cut) * e, 0.35)
+
+
 SFX_LIST = {
     "boom": boom, "whoosh": whoosh, "pop": pop, "ding": ding, "caching": caching,
     "boing": boing, "erro": buzzer, "trombone_triste": sad_trombone, "scratch": scratch,
     "glitch": glitch, "tambor": tambor, "buzina": airhorn, "tada": tada,
     "suspense": suspense, "risada": risada, "bonk": bonk,
+    "ploc": ploc, "splash": splash, "agua": agua, "transicao_suave": transicao_suave,
 }
 
 
@@ -301,6 +340,28 @@ def music(bpm, chords, pattern, bars=8, style="divertida"):
     return norm(np.tanh(buf * 1.2), 0.8)
 
 
+def ambiente():
+    """Trilha calma estilo documentário: pad + notas de piano esparsas (60 bpm)."""
+    beat = 1.0
+    acordes = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 66]]
+    total = 16 * 4 * beat / 2
+    buf = np.zeros(int(SR * total) + SR)
+    for b in range(8):
+        ac = acordes[b % 4]
+        tsec = b * 4 * beat
+        d = 4 * beat + 1.5
+        tt = t(d)
+        pad = sum(lowpass(tone(NOTE(n), d, "saw"), 700) for n in ac) / len(ac)
+        e = np.minimum(1, tt / 1.2) * np.minimum(1, np.maximum(0, (d - tt) / 1.5))
+        place(buf, pad * e, tsec, 0.35)
+        for k, s_ in enumerate((0, 1.5, 2.5)):
+            n = ac[(b + k) % 4] + 12
+            x = sum(tone(NOTE(n) * h, 2.5) / h ** 2 for h in (1, 2, 3)) * env(int(2.5 * SR), 0.003, 1, 3.5)
+            place(buf, x, tsec + s_ * beat, 0.22)
+    buf = buf[: int(SR * total)]
+    return norm(buf, 0.75)
+
+
 def main():
     SFX.mkdir(parents=True, exist_ok=True)
     MUS.mkdir(parents=True, exist_ok=True)
@@ -311,6 +372,7 @@ def main():
                                        {"kick": [0, 4], "snare": [2, 6]}, 8, "divertida"))
     save(MUS / "lofi.wav", music(82, [57, 53, 60, 55], {"kick": [0, 5], "snare": [4]}, 8, "lofi"))
     save(MUS / "drama.wav", music(70, [45, 41, 43, 40], {"kick": [0], "snare": []}, 4, "drama"))
+    save(MUS / "ambiente.wav", ambiente())
     print("musicas ok")
 
 

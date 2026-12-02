@@ -36,7 +36,7 @@ const candidatos = [
 const browserExecutable = candidatos[0] ?? null;
 
 const serveUrl = await bundle({entryPoint: path.join(dir, 'src/index.ts'), publicDir: path.join(dir, 'public')});
-const composition = await selectComposition({serveUrl, id: 'Meme', inputProps, browserExecutable, logLevel: 'error'});
+const composition = await selectComposition({serveUrl, id: inputProps.tema === 'documentario' ? 'Documentario' : 'Meme', inputProps, browserExecutable, logLevel: 'error'});
 let ultimo = -1;
 await renderMedia({
   composition,

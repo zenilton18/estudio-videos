@@ -46,6 +46,9 @@ baixar_voz pt_BR-jeff-medium jeff/medium 042dffe4bb69eb5e9f5cf97f951b1e59
 mkdir -p remotion/public/fonts
 cp --update=none remotion/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2 remotion/public/fonts/Anton.woff2 || true
 cp --update=none remotion/node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2 remotion/public/fonts/Bangers.woff2 || true
+cp --update=none remotion/node_modules/@fontsource/playfair-display/files/playfair-display-latin-700-normal.woff2 remotion/public/fonts/Playfair700.woff2 || true
+cp --update=none remotion/node_modules/@fontsource/playfair-display/files/playfair-display-latin-900-normal.woff2 remotion/public/fonts/Playfair900.woff2 || true
+cp --update=none remotion/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2 remotion/public/fonts/Inter600.woff2 || true
 # Sons e músicas (gerados por síntese)
 ls assets/sfx/*.wav >/dev/null 2>&1 || python3 tools/gerar_sons.py
 mkdir -p roteiros audios imagens videos-originais legendas renders

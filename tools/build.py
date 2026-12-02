@@ -95,8 +95,14 @@ def tempos_palavras(fala, inicio, dur):
     """Distribui o tempo da fala entre as palavras (peso = letras + pausa da pontuação)."""
     tokens = fala.split()
     pesos, itens = [], []
+    dentro = False  # suporta ênfase em várias palavras: *salva esse vídeo*
     for tk in tokens:
-        enf = "*" in tk
+        abre, fecha = tk.startswith("*"), tk.rstrip(".,;:!?…").endswith("*")
+        enf = dentro or abre or fecha or "*" in tk
+        if abre and not fecha:
+            dentro = True
+        elif fecha:
+            dentro = False
         txt = tk.replace("*", "")
         letras = len(re.sub(r"\W", "", txt)) or 1
         pausa = 3 if re.search(r"[.!?…]$", txt) else (1.5 if re.search(r"[,;:]$", txt) else 0)
@@ -176,6 +182,34 @@ def mixar(falas, efeitos, musica, vol_musica, total, saida):
          "-map", "[out]", "-ac", "2", "-ar", str(SR), str(saida)])
 
 
+CAMPOS_DOC = ("kicker", "titulo", "sprites", "lupa", "ondas", "linha", "sequencia", "respingo", "bolhas", "raios", "escurecer")
+
+
+def publicar_imagens(valor, pub_job, slug):
+    """Copia para remotion/public/jobs/<slug> toda imagem citada ("imagens/...") e reescreve o caminho."""
+    if isinstance(valor, dict):
+        out = {k: publicar_imagens(v, pub_job, slug) for k, v in valor.items()}
+        if "imagem" in out and isinstance(valor.get("imagem"), str) and "foco" in valor and "aspecto" not in valor:
+            try:
+                from PIL import Image
+                with Image.open(ROOT / valor["imagem"]) as im:
+                    out["aspecto"] = round(im.height / im.width, 4)
+            except Exception:
+                pass
+        return out
+    if isinstance(valor, list):
+        return [publicar_imagens(v, pub_job, slug) for v in valor]
+    if isinstance(valor, str) and valor.startswith("imagens/"):
+        src = ROOT / valor
+        if not src.exists():
+            log(f"aviso: imagem {src} não encontrada")
+            return valor
+        destino = pub_job / valor.replace("/", "__")
+        shutil.copy(src, destino)
+        return f"jobs/{slug}/{destino.name}"
+    return valor
+
+
 def roteiro_md(r, cenas_out, path):
     linhas = [f"# {r.get('titulo', '')}", "", f"Ideia: {r.get('ideia', '')}", "",
               f"Música: {r.get('musica', 'nenhuma')} · Duração: {cenas_out[-1]['inicio'] + cenas_out[-1]['dur']:.1f}s", ""]
@@ -183,7 +217,7 @@ def roteiro_md(r, cenas_out, path):
         linhas += [f"## Cena {i} ({co['inicio']:.1f}s – {co['inicio'] + co['dur']:.1f}s)",
                    f"- **Narração:** {c.get('fala', '') or '(sem fala)'}",
                    f"- **Visual:** {c.get('descricao', '')}",
-                   f"- **Estilo/fundo:** {co['estilo']} / {co['fundo']} · **Câmera:** {co['camera']} · **Transição:** {co['transicao']}",
+                   f"- **Estilo/fundo:** {co.get('estilo', r.get('tema', 'meme'))} / {co.get('fundo') or co.get('imagem') or '—'} · **Câmera:** {co.get('camera', '—')} · **Transição:** {co.get('transicao', 'fusao')}",
                    f"- **Efeitos:** {', '.join(s.get('som', '') for s in c.get('sfx', [])) or '—'}", ""]
     path.write_text("\n".join(linhas), encoding="utf-8")
 
@@ -196,6 +230,7 @@ def main():
     rpath = Path(args[0]).resolve()
     r = json.loads(rpath.read_text(encoding="utf-8"))
     slug = r.get("slug") or slugify(r.get("titulo", rpath.stem))
+    tema = r.get("tema", "meme")
     log("projeto:", slug)
 
     aud_dir = ROOT / "audios" / slug
@@ -257,6 +292,15 @@ def main():
                 imagem = f"jobs/{slug}/{src.name}"
             else:
                 log(f"aviso: imagem {src} não encontrada")
+        if tema == "documentario":
+            co = {"inicio": round(t, 3), "dur": round(dur, 3), "imagem": imagem, "fundo": c.get("fundo"),
+                  "camera": c.get("camera", "zoom_in")}
+            for k in CAMPOS_DOC:
+                if k in c:
+                    co[k] = publicar_imagens(c[k], pub_job, slug)
+            cenas_out.append(co)
+            t += dur
+            continue
         cenas_out.append({
             "inicio": round(t, 3), "dur": round(dur, 3), "estilo": estilo,
             "fundo": c.get("fundo", "amarelo"), "imagem": imagem,
@@ -270,7 +314,7 @@ def main():
     if total > 60:
         log("aviso: passou de 60s — encurte falas para Shorts/Reels")
 
-    legendas = agrupar_legendas(palavras)
+    legendas = agrupar_legendas(palavras, 4, 26) if tema == "documentario" else agrupar_legendas(palavras)
     enfases = [p["inicio"] for p in palavras if p["enfase"]]
 
     # legendas SRT + JSON
@@ -290,7 +334,7 @@ def main():
     shutil.copy(mix, pub_job / "mix.wav")
     log("áudio mixado:", mix.relative_to(ROOT))
 
-    props = {"durSeg": total, "audio": f"jobs/{slug}/mix.wav", "cenas": cenas_out,
+    props = {"tema": tema, "durSeg": total, "audio": f"jobs/{slug}/mix.wav", "cenas": cenas_out,
              "legendas": legendas, "enfases": enfases, "estiloLegenda": r.get("estilo_legenda", "amarelo")}
     props_path = pub_job / "props.json"
     props_path.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
