@@ -1,0 +1,76 @@
+{
+  "titulo": "Gastou o salário todo em compras",
+  "slug": "salario-em-compras",
+  "ideia": "Crie um meme engraçado sobre alguém que gastou todo o salário em compras",
+  "voz": {"velocidade": 1.1},
+  "musica": "divertida",
+  "volume_musica": 0.2,
+  "estilo_legenda": "amarelo",
+  "cenas": [
+    {
+      "fala": "Dia cinco. O *salário* caiu na conta.",
+      "descricao": "Celular com notificação de pix; dinheiro chovendo; personagem pulando de alegria",
+      "estilo": "pov", "topo": "o salário caiu", "fundo": "banco",
+      "personagens": [{"emoji": "🤑", "anim": "pular", "pos": "centro"}],
+      "particulas": "💸💵", "camera": "punch", "transicao": "flash",
+      "sfx": [{"som": "caching", "quando": "enfase"}]
+    },
+    {
+      "fala": "Eu prometi: esse mês eu vou *economizar*.",
+      "descricao": "Personagem sério, mão no peito, fazendo juramento",
+      "estilo": "normal", "fundo": "quarto",
+      "personagens": [{"emoji": "😇", "anim": "flutuar", "pos": "centro", "balao": "ECONOMIA!"}],
+      "camera": "zoom_in", "transicao": "whip",
+      "sfx": [{"som": "ding", "quando": "enfase", "volume": 0.5}]
+    },
+    {
+      "fala": "Cinco minutos depois.",
+      "descricao": "Cartela de tempo estilo documentário",
+      "estilo": "texto", "fundo": "preto", "texto_tela": "5 MINUTOS DEPOIS…",
+      "personagens": [], "camera": "nenhuma", "transicao": "glitch", "dur_min": 1.8,
+      "sfx": [{"som": "scratch", "quando": "inicio"}]
+    },
+    {
+      "fala": "Tênis novo, fone novo, uma airfryer, e um *patinete elétrico*.",
+      "descricao": "Shopping; sacolas e produtos caindo do céu em volta do personagem enlouquecido",
+      "estilo": "normal", "fundo": "shopping",
+      "personagens": [
+        {"emoji": "🤪", "anim": "tremer", "pos": "centro"},
+        {"emoji": "👟", "anim": "cair", "pos": "esquerda", "tamanho": 200, "atraso": 0.3},
+        {"emoji": "🎧", "anim": "cair", "pos": "direita", "tamanho": 200, "atraso": 0.8},
+        {"emoji": "🛴", "anim": "entrar_direita", "pos": "baixo", "tamanho": 260, "atraso": 2.2}
+      ],
+      "particulas": "🛍️💳", "camera": "tremer", "transicao": "zoom",
+      "sfx": [{"som": "pop", "quando": 0.4}, {"som": "pop", "quando": 0.9}, {"som": "pop", "quando": 1.5}, {"som": "buzina", "quando": "enfase", "volume": 0.5}]
+    },
+    {
+      "fala": "Plantão urgente: homem descobre que o mês tem trinta dias.",
+      "descricao": "Telejornal fake; repórter assustado no estúdio",
+      "estilo": "noticia", "fundo": "estudio",
+      "manchete": "Homem descobre que o mês tem 30 dias",
+      "personagens": [{"emoji": "😱", "anim": "pulsar", "pos": "topo", "tamanho": 340}],
+      "camera": "zoom_in", "transicao": "flash",
+      "sfx": [{"som": "tambor", "quando": "inicio", "volume": 0.5}]
+    },
+    {
+      "fala": "Saldo: *dois reais e trinta centavos*.",
+      "descricao": "Close dramático no extrato zerado; vinheta vermelha piscando",
+      "estilo": "choque", "fundo": "vermelho", "texto_tela": "R$ 2,30",
+      "personagens": [{"emoji": "💀", "anim": "tremer", "pos": "baixo", "tamanho": 300}],
+      "camera": "punch", "transicao": "corte",
+      "sfx": [{"som": "boom", "quando": "inicio"}, {"som": "erro", "quando": "enfase", "volume": 0.4}]
+    },
+    {
+      "fala": "Agora é miojo até o dia trinta. Mas olha que patinete *lindo*.",
+      "descricao": "Personagem triste com miojo, mas rindo de nervoso ao lado do patinete",
+      "estilo": "normal", "fundo": "cozinha",
+      "personagens": [
+        {"emoji": "🥲", "anim": "balancar", "pos": "esquerda"},
+        {"emoji": "🍜", "anim": "flutuar", "pos": "direita", "tamanho": 260},
+        {"emoji": "🛴", "anim": "pulsar", "pos": "baixo", "tamanho": 220}
+      ],
+      "camera": "zoom_out", "transicao": "whip", "pausa": 0.6,
+      "sfx": [{"som": "trombone_triste", "quando": "inicio", "volume": 0.6}, {"som": "risada", "quando": "fim", "volume": 0.5}]
+    }
+  ]
+}

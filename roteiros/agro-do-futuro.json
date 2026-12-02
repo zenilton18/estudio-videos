@@ -1,0 +1,124 @@
+{
+  "titulo": "Como ficar milionário com uma fazenda de insetos em 2027",
+  "slug": "agro-do-futuro",
+  "ideia": "Meme: tutorial absurdo de coach do agro ensinando a ficar milionário com fazenda de insetos em 2027 (gancho: Plano Clima cita insetos comestíveis)",
+  "voz": {"velocidade": 1.2},
+  "musica": "divertida",
+  "volume_musica": 0.18,
+  "estilo_legenda": "amarelo",
+  "cenas": [
+    {
+      "fala": "Plantão: o plano do governo citou *insetos* como proteína.",
+      "descricao": "Telejornal fake AO VIVO, faixa de urgente; emoji assustado",
+      "estilo": "noticia", "imagem": "imagens/agro-do-futuro/jornal.png",
+      "manchete": "Governo cita insetos no plano",
+      "personagens": [{"emoji": "😱", "anim": "pulsar", "pos": "topo", "tamanho": 320}],
+      "camera": "zoom_in", "transicao": "flash",
+      "sfx": [{"som": "tambor", "quando": "inicio", "volume": 0.45}]
+    },
+    {
+      "fala": "Em dois mil e vinte e sete, quem não tiver fazenda de inseto vai ficar *pobre*. Eu vou te ensinar a ficar milionário em cinco passos.",
+      "descricao": "Coach de óculos escuros num escritório de luxo, dinheiro chovendo",
+      "estilo": "normal", "imagem": "imagens/agro-do-futuro/escritorio-2.png",
+      "topo": "TUTORIAL: AGRO DO FUTURO 🦗💰",
+      "personagens": [{"emoji": "😎", "anim": "entrar_esquerda", "pos": "centro", "tamanho": 400}],
+      "particulas": "💸💵", "camera": "zoom_in", "transicao": "whip",
+      "sfx": [{"som": "caching", "quando": "enfase"}]
+    },
+    {
+      "fala": "Passo um: compre um pote de sorvete. Pronto. Você já é *fazendeiro*.",
+      "descricao": "Cozinha; pote gigante girando como se fosse um latifúndio",
+      "estilo": "normal", "imagem": "imagens/agro-do-futuro/cozinha-1.png",
+      "topo": "PASSO 1: A FAZENDA",
+      "personagens": [
+        {"emoji": "🫙", "anim": "crescer", "pos": "centro", "tamanho": 360},
+        {"emoji": "😎", "anim": "pular", "pos": [80, 62], "tamanho": 200, "atraso": 0.8}
+      ],
+      "camera": "punch", "transicao": "zoom",
+      "sfx": [{"som": "boing", "quando": "enfase"}]
+    },
+    {
+      "fala": "Passo dois: contrate seu primeiro funcionário. O Robson. Salário: uma folha de *alface*.",
+      "descricao": "Fazenda; grilo gigante apresentado como funcionário, alface caindo",
+      "estilo": "normal", "imagem": "imagens/agro-do-futuro/fazenda.png",
+      "topo": "PASSO 2: O FUNCIONÁRIO",
+      "personagens": [{"emoji": "🦗", "anim": "tremer", "pos": "centro", "tamanho": 520, "balao": "CRI CRI"}],
+      "particulas": "🥬", "camera": "zoom_in", "transicao": "whip",
+      "sfx": [{"som": "boom", "quando": 1.6}]
+    },
+    {
+      "fala": "Passo três: deixa eles namorarem. Em uma semana, três grilos. Em um mês, *três milhões*.",
+      "descricao": "Tela sendo tomada por grilos; contador gigante",
+      "estilo": "normal", "fundo": "verde",
+      "topo": "PASSO 3: A REPRODUÇÃO",
+      "texto_tela": "3.000.000 🦗",
+      "personagens": [
+        {"emoji": "🦗", "anim": "pular", "pos": "esquerda", "tamanho": 220},
+        {"emoji": "💕", "anim": "pulsar", "pos": "centro", "tamanho": 160},
+        {"emoji": "🦗", "anim": "pular", "pos": "direita", "tamanho": 220, "espelhar": true}
+      ],
+      "particulas": "🦗", "camera": "tremer", "transicao": "flash",
+      "sfx": [{"som": "buzina", "quando": "enfase", "volume": 0.5}]
+    },
+    {
+      "fala": "Passo quatro: abra seu delivery. O *GriloFood*.",
+      "descricao": "Conversa de WhatsApp com cliente decepcionado",
+      "estilo": "chat",
+      "mensagens": [
+        {"de": "outro", "nome": "Cliente", "texto": "Boa noite, tem picanha?"},
+        {"de": "eu", "texto": "Tem gafanhoto ao alho 🦗🧄"},
+        {"de": "outro", "nome": "Cliente", "texto": "..."},
+        {"de": "eu", "texto": "Promoção: leve 2 mil, pague mil 🔥"}
+      ],
+      "camera": "zoom_in", "transicao": "glitch", "dur_min": 3.6,
+      "sfx": [{"som": "pop", "quando": 0.3}, {"som": "pop", "quando": 1.1}, {"som": "pop", "quando": 2.0}, {"som": "pop", "quando": 2.8}]
+    },
+    {
+      "fala": "Passo cinco: exporta pra Europa. Lá um grilo vale uma *barra de ouro*.",
+      "descricao": "Rua europeia com Torre Eiffel; grilo de ouro e moedas",
+      "estilo": "normal", "imagem": "imagens/agro-do-futuro/europa-1.png",
+      "topo": "PASSO 5: EXPORTAÇÃO",
+      "texto_tela": "1 🦗 = 1 BARRA DE OURO",
+      "personagens": [
+        {"emoji": "🦗", "anim": "girar", "pos": "esquerda", "tamanho": 260},
+        {"emoji": "🪙", "anim": "pulsar", "pos": "direita", "tamanho": 260}
+      ],
+      "particulas": "🪙", "camera": "pan_direita", "transicao": "zoom",
+      "sfx": [{"som": "tada", "quando": "enfase", "volume": 0.6}]
+    },
+    {
+      "fala": "Resultado?",
+      "descricao": "Telejornal fake anunciando o novo milionário",
+      "estilo": "noticia", "imagem": "imagens/agro-do-futuro/jornal.png",
+      "manchete": "Jovem fica milionário com pote de sorvete",
+      "personagens": [{"emoji": "🤑", "anim": "pular", "pos": "topo", "tamanho": 340}],
+      "camera": "punch", "transicao": "flash", "dur_min": 2.4,
+      "sfx": [{"som": "tambor", "quando": "inicio", "volume": 0.5}]
+    },
+    {
+      "fala": "Saldo atual: um grilo. E ele *fugiu*.",
+      "descricao": "Choque: fundo vermelho, saldo zerado, caveira, pote vazio",
+      "estilo": "choque", "fundo": "vermelho",
+      "texto_tela": "SALDO: R$ 0,00",
+      "personagens": [
+        {"emoji": "💀", "anim": "tremer", "pos": "esquerda", "tamanho": 280},
+        {"emoji": "🫙", "anim": "balancar", "pos": "direita", "tamanho": 240},
+        {"emoji": "🦗", "anim": "entrar_direita", "pos": [85, 30], "tamanho": 140, "atraso": 1.2}
+      ],
+      "camera": "punch", "transicao": "corte",
+      "sfx": [{"som": "scratch", "quando": "inicio"}, {"som": "trombone_triste", "quando": 0.7, "volume": 0.6}]
+    },
+    {
+      "fala": "Não é sobre ter grilo. É sobre *mentalidade*.",
+      "descricao": "Encerramento: coach e grilo lado a lado, hashtag",
+      "estilo": "normal", "fundo": "roxo",
+      "texto_tela": "#AGRODOFUTURO",
+      "personagens": [
+        {"emoji": "😎", "anim": "balancar", "pos": "esquerda", "tamanho": 320},
+        {"emoji": "🦗", "anim": "balancar", "pos": "direita", "tamanho": 320, "espelhar": true}
+      ],
+      "camera": "zoom_out", "transicao": "whip", "pausa": 0.8,
+      "sfx": [{"som": "risada", "quando": "fim", "volume": 0.55}]
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+[
+ {
+  "texto": "Plantão:",
+  "inicio": 0.08,
+  "fim": 0.462,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "o",
+  "inicio": 0.529,
+  "fim": 0.642,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "plano",
+  "inicio": 0.642,
+  "fim": 0.934,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "do",
+  "inicio": 0.934,
+  "fim": 1.091,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "governo",
+  "inicio": 1.091,
+  "fim": 1.473,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "citou",
+  "inicio": 1.473,
+  "fim": 1.765,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "insetos",
+  "inicio": 1.765,
+  "fim": 2.147,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "como",
+  "inicio": 2.147,
+  "fim": 2.394,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "proteína.",
+  "inicio": 2.394,
+  "fim": 2.82,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Em",
+  "inicio": 3.285,
+  "fim": 3.439,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "dois",
+  "inicio": 3.439,
+  "fim": 3.68,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "mil",
+  "inicio": 3.68,
+  "fim": 3.877,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 3.877,
+  "fim": 3.987,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vinte",
+  "inicio": 3.987,
+  "fim": 4.272,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "e",
+  "inicio": 4.272,
+  "fim": 4.382,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sete,",
+  "inicio": 4.382,
+  "fim": 4.623,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "quem",
+  "inicio": 4.689,
+  "fim": 4.93,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "não",
+  "inicio": 4.93,
+  "fim": 5.127,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "tiver",
+  "inicio": 5.127,
+  "fim": 5.412,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "fazenda",
+  "inicio": 5.412,
+  "fim": 5.785,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 5.785,
+  "fim": 5.938,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "inseto",
+  "inicio": 5.938,
+  "fim": 6.267,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vai",
+  "inicio": 6.267,
+  "fim": 6.465,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ficar",
+  "inicio": 6.465,
+  "fim": 6.75,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pobre.",
+  "inicio": 6.75,
+  "fim": 7.035,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Eu",
+  "inicio": 7.166,
+  "fim": 7.32,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vou",
+  "inicio": 7.32,
+  "fim": 7.517,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "te",
+  "inicio": 7.517,
+  "fim": 7.671,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ensinar",
+  "inicio": 7.671,
+  "fim": 8.043,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "a",
+  "inicio": 8.043,
+  "fim": 8.153,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ficar",
+  "inicio": 8.153,
+  "fim": 8.438,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "milionário",
+  "inicio": 8.438,
+  "fim": 8.943,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "em",
+  "inicio": 8.943,
+  "fim": 9.096,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "cinco",
+  "inicio": 9.096,
+  "fim": 9.381,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "passos.",
+  "inicio": 9.381,
+  "fim": 9.71,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Passo",
+  "inicio": 10.172,
+  "fim": 10.549,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um:",
+  "inicio": 10.549,
+  "fim": 10.752,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "compre",
+  "inicio": 10.839,
+  "fim": 11.274,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um",
+  "inicio": 11.274,
+  "fim": 11.477,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pote",
+  "inicio": 11.477,
+  "fim": 11.796,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 11.796,
+  "fim": 12.0,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sorvete.",
+  "inicio": 12.0,
+  "fim": 12.493,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Pronto.",
+  "inicio": 12.667,
+  "fim": 13.102,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Você",
+  "inicio": 13.276,
+  "fim": 13.595,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "já",
+  "inicio": 13.595,
+  "fim": 13.799,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "é",
+  "inicio": 13.799,
+  "fim": 13.944,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "fazendeiro.",
+  "inicio": 13.944,
+  "fim": 14.611,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Passo",
+  "inicio": 15.115,
+  "fim": 15.493,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "dois:",
+  "inicio": 15.493,
+  "fim": 15.813,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "contrate",
+  "inicio": 15.9,
+  "fim": 16.452,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "seu",
+  "inicio": 16.452,
+  "fim": 16.714,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "primeiro",
+  "inicio": 16.714,
+  "fim": 17.266,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "funcionário.",
+  "inicio": 17.266,
+  "fim": 17.993,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "O",
+  "inicio": 18.167,
+  "fim": 18.313,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "Robson.",
+  "inicio": 18.313,
+  "fim": 18.749,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Salário:",
+  "inicio": 18.923,
+  "fim": 19.417,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "uma",
+  "inicio": 19.505,
+  "fim": 19.766,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "folha",
+  "inicio": 19.766,
+  "fim": 20.144,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 20.144,
+  "fim": 20.348,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "alface.",
+  "inicio": 20.348,
+  "fim": 20.784,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Passo",
+  "inicio": 21.288,
+  "fim": 21.681,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "três:",
+  "inicio": 21.681,
+  "fim": 22.013,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "deixa",
+  "inicio": 22.103,
+  "fim": 22.496,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "eles",
+  "inicio": 22.496,
+  "fim": 22.828,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "namorarem.",
+  "inicio": 22.828,
+  "fim": 23.462,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Em",
+  "inicio": 23.643,
+  "fim": 23.855,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "uma",
+  "inicio": 23.855,
+  "fim": 24.126,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "semana,",
+  "inicio": 24.126,
+  "fim": 24.579,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "três",
+  "inicio": 24.67,
+  "fim": 25.002,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "grilos.",
+  "inicio": 25.002,
+  "fim": 25.455,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Em",
+  "inicio": 25.636,
+  "fim": 25.847,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um",
+  "inicio": 25.847,
+  "fim": 26.059,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "mês,",
+  "inicio": 26.059,
+  "fim": 26.33,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "três",
+  "inicio": 26.421,
+  "fim": 26.753,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "milhões.",
+  "inicio": 26.753,
+  "fim": 27.267,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Passo",
+  "inicio": 27.778,
+  "fim": 28.163,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "quatro:",
+  "inicio": 28.163,
+  "fim": 28.607,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "abra",
+  "inicio": 28.696,
+  "fim": 29.022,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "seu",
+  "inicio": 29.022,
+  "fim": 29.289,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "delivery.",
+  "inicio": 29.289,
+  "fim": 29.852,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "O",
+  "inicio": 30.03,
+  "fim": 30.178,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "GriloFood.",
+  "inicio": 30.178,
+  "fim": 30.8,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Passo",
+  "inicio": 31.378,
+  "fim": 31.715,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "cinco:",
+  "inicio": 31.715,
+  "fim": 32.051,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "exporta",
+  "inicio": 32.129,
+  "fim": 32.57,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "pra",
+  "inicio": 32.57,
+  "fim": 32.803,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "Europa.",
+  "inicio": 32.803,
+  "fim": 33.192,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Lá",
+  "inicio": 33.347,
+  "fim": 33.528,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "um",
+  "inicio": 33.528,
+  "fim": 33.71,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "grilo",
+  "inicio": 33.71,
+  "fim": 34.047,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "vale",
+  "inicio": 34.047,
+  "fim": 34.332,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "uma",
+  "inicio": 34.332,
+  "fim": 34.565,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "barra",
+  "inicio": 34.565,
+  "fim": 34.902,
+  "enfase": true,
+  "quebra": false
+ },
+ {
+  "texto": "de",
+  "inicio": 34.902,
+  "fim": 35.083,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ouro.",
+  "inicio": 35.083,
+  "fim": 35.368,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Resultado?",
+  "inicio": 35.854,
+  "fim": 36.375,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "Saldo",
+  "inicio": 38.254,
+  "fim": 38.638,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "atual:",
+  "inicio": 38.638,
+  "fim": 39.023,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "um",
+  "inicio": 39.111,
+  "fim": 39.318,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "grilo.",
+  "inicio": 39.318,
+  "fim": 39.703,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "E",
+  "inicio": 39.88,
+  "fim": 40.028,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ele",
+  "inicio": 40.028,
+  "fim": 40.294,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "fugiu.",
+  "inicio": 40.294,
+  "fim": 40.679,
+  "enfase": true,
+  "quebra": true
+ },
+ {
+  "texto": "Não",
+  "inicio": 41.186,
+  "fim": 41.434,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "é",
+  "inicio": 41.434,
+  "fim": 41.572,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sobre",
+  "inicio": 41.572,
+  "fim": 41.93,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "ter",
+  "inicio": 41.93,
+  "fim": 42.177,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "grilo.",
+  "inicio": 42.177,
+  "fim": 42.535,
+  "enfase": false,
+  "quebra": true
+ },
+ {
+  "texto": "É",
+  "inicio": 42.7,
+  "fim": 42.838,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "sobre",
+  "inicio": 42.838,
+  "fim": 43.196,
+  "enfase": false,
+  "quebra": false
+ },
+ {
+  "texto": "mentalidade.",
+  "inicio": 43.196,
+  "fim": 43.884,
+  "enfase": true,
+  "quebra": true
+ }
+]

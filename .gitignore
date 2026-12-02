@@ -1,0 +1,19 @@
+remotion/node_modules/
+remotion/public/jobs/
+tools/piper/
+assets/voices/*.onnx
+assets/voices/*.onnx.json
+assets/voices/MODEL_CARD
+audios/
+videos-originais/
+renders/*.mp4
+renders/*.jpg
+*.raw.wav
+tools/venv/
+tools/venv-img/
+# gerados por tools/gerar_sons.py (determinísticos)
+assets/sfx/*.wav
+assets/music/*.wav
+# testes
+imagens/teste-ia/
+comparacao-vozes.mp3
