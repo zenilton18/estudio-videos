@@ -28,15 +28,22 @@ Molde reutilizável: só muda o roteiro. Exemplo completo: `roteiros/isca-popper
 |---|---|
 | `fala` | narração; `*várias palavras*` = destaque laranja |
 | `imagem` / `fundo` | `imagens/popper/rio-1.png` / cor CSS |
+| `agua` (cena) | y% onde começa a água no cenário → água ondulando (descubra sobrepondo uma grade de %) |
 | `camera` | `zoom_in` `zoom_out` `pan_esquerda` `pan_direita` `subir` `descer` `nenhuma` |
 | `kicker`, `titulo` | `"você sabia?"`, `"A isca que *grita*"` |
-| `sprites` | `[{"imagem","pos":[x%,y%],"largura":px,"anim":"boiar|nadar|entrar|zoom|tremer","toques":[s],"espelhar"}]` |
+| `sprites` | `[{"imagem","pos":[x%,y%],"largura":px,"anim":"boiar|nadar|entrar|zoom|tremer","toques":[s],"espelhar","agua":0.32}]` — `agua` = fração submersa: linha d'água, parte de baixo distorcida, reflexo, espuma/bolhas nos toques. **Posicione a isca abaixo da linha d'água do cenário** |
 | `lupa` | `{"imagem","foco":[x%,y%] da imagem,"zoom":2.4,"pos":[x%,y%],"raio":190,"alvo":[x%,y%] na tela,"inicio":s}` |
 | `ondas` | `[{"pos","tipo":"agua|som","intervalo":s,"direcao":rad,"cor","inicio"}]` |
 | `linha` | `{"pontos":[[x,y],...],"inicio","dur"}` linha brilhante (ex.: linha lateral) |
 | `sequencia` | `{"textos":["1…","2…","FISGA!"],"inicio","intervalo","pos","tamanho"}` |
-| `respingo` | `{"pos","tempos":[s]}` gotas de água |
+| `respingo` | `{"pos","tempos":[s],"forte":true}` gotas; `forte` = explosão/ataque (coluna de água) |
 | `bolhas`, `raios` | `true` |
 | `sfx` | `ploc` `splash` `agua` `transicao_suave` + os do meme |
 
 Música recomendada: `"musica": "ambiente"`, `volume_musica` 0.2–0.25, voz `velocidade` ≈ 1.08.
+
+## Lições (vídeo da isca popper)
+- Isca "em cima" do cenário parece colagem: use `agua` no sprite e na cena, e coloque o sprite **dentro** da área de água.
+- Mostre o produto em todas as cenas de superfície (o usuário notou quando ele sumia).
+- Efeitos que começam em t < 0.5 s acontecem durante a fusão com a cena anterior: comece eventos importantes em ≥ 0.55 s.
+- Versão curta (~35 s): 6 cenas, juntar ideias afins (ouvido + linha lateral; quando/onde + encerramento).

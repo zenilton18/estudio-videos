@@ -35,12 +35,14 @@ export type Sprite = {
   atraso?: number;
   anim?: 'nenhuma' | 'boiar' | 'nadar' | 'entrar' | 'zoom' | 'tremer';
   toques?: number[]; // segundos (relativos à cena) em que a isca dá um "tranco"
+  agua?: number; // fração da altura submersa (ex.: 0.32) — ativa linha d'água, reflexo e espuma
+  aspecto?: number; // altura/largura (preenchido pelo build.py)
 };
 export type Lupa = {imagem: string; foco: XY; zoom?: number; pos: XY; raio?: number; alvo?: XY; inicio?: number; aspecto?: number};
 export type Ondas = {pos: XY; tipo?: 'agua' | 'som'; inicio?: number; intervalo?: number; cor?: string; direcao?: number};
 export type Linha = {pontos: XY[]; cor?: string; inicio?: number; dur?: number; espessura?: number};
 export type SequenciaTxt = {textos: string[]; inicio?: number; intervalo?: number; pos?: XY; tamanho?: number};
-export type Respingo = {pos: XY; tempos: number[]};
+export type Respingo = {pos: XY; tempos: number[]; forte?: boolean};
 
 export type CenaDoc = {
   inicio: number;
@@ -59,6 +61,7 @@ export type CenaDoc = {
   bolhas?: boolean;
   raios?: boolean;
   escurecer?: number; // 0–1 véu escuro para legibilidade
+  agua?: number; // y% onde começa a água no cenário: ativa ondulação animada
 };
 
 export type DocProps = {durSeg: number; audio?: string; cenas: CenaDoc[]; legendas: Legenda[]};
@@ -99,8 +102,26 @@ const Destaque: React.FC<{texto: string}> = ({texto}) => (
   </>
 );
 
+
+// ---------- água animada (distorção SVG) ----------
+const FiltroAgua: React.FC<{id: string; escala?: number}> = ({id, escala = 16}) => {
+  const f = useCurrentFrame();
+  const bx = 0.0032 + 0.0007 * Math.sin(f * 0.06);
+  const by = 0.028 + 0.006 * Math.sin(f * 0.045 + 1.3);
+  return (
+    <svg width={0} height={0} style={{position: 'absolute'}}>
+      <defs>
+        <filter id={id} x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency={`${bx} ${by}`} numOctaves={2} seed={4} result="ruido" />
+          <feDisplacementMap in="SourceGraphic" in2="ruido" scale={escala} xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+    </svg>
+  );
+};
+
 // ---------- fundo + câmera ----------
-const Fundo: React.FC<{c: CenaDoc}> = ({c}) => {
+const Fundo: React.FC<{c: CenaDoc; idAgua: string}> = ({c, idAgua}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const p = f / Math.max(1, c.dur * fps);
@@ -122,6 +143,20 @@ const Fundo: React.FC<{c: CenaDoc}> = ({c}) => {
   return (
     <AbsoluteFill style={{background: c.fundo ?? 'linear-gradient(180deg,#0b2a3a,#06141d)', transform: t}}>
       {c.imagem ? <Img src={staticFile(c.imagem)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
+      {c.imagem && c.agua !== undefined ? (
+        <Img
+          src={staticFile(c.imagem)}
+          style={{
+            position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
+            filter: `url(#${idAgua})`,
+            WebkitMaskImage: `linear-gradient(180deg, transparent ${c.agua}%, #000 ${c.agua + 4}%)`,
+            maskImage: `linear-gradient(180deg, transparent ${c.agua}%, #000 ${c.agua + 4}%)`,
+          }}
+        />
+      ) : null}
+      {c.agua !== undefined ? (
+        <AbsoluteFill style={{background: `linear-gradient(180deg, transparent ${c.agua}%, rgba(255,255,255,${0.05 + 0.03 * Math.sin(f / 9)}) ${c.agua + 8}%, transparent ${c.agua + 30}%)`, mixBlendMode: 'screen'}} />
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -167,19 +202,22 @@ const Bolhas: React.FC = () => {
 };
 
 // ---------- camadas ----------
-const SpriteView: React.FC<{s: Sprite; idx: number}> = ({s, idx}) => {
+const SpriteView: React.FC<{s: Sprite; idx: number; idAgua: string}> = ({s, idx, idAgua}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const f = frame - Math.round((s.atraso ?? 0) * fps);
   if (f < 0) return null;
   const [x, y] = px(s.pos ?? [50, 50]);
   const larg = s.largura ?? 600;
+  const h = larg * (s.aspecto ?? 0.4);
+  const sub = s.agua ?? 0;
+  const yw = h * (1 - sub); // linha d'água em px dentro do sprite
   const ent = spring({frame: f, fps, config: {damping: 16, stiffness: 90}});
   let tx = 0, ty = 0, rot = s.rotacao ?? 0, sc = 1, op = 1;
   switch (s.anim ?? 'boiar') {
     case 'boiar':
-      ty = Math.sin(f / 14) * 8;
-      rot += Math.sin(f / 18) * 3;
+      ty = Math.sin(f / 13) * 6;
+      rot += Math.sin(f / 17) * 2.5 + Math.sin(f / 7) * 0.8;
       op = ent;
       break;
     case 'nadar':
@@ -200,18 +238,67 @@ const SpriteView: React.FC<{s: Sprite; idx: number}> = ({s, idx}) => {
       ty = (random(`sy${idx}${f}`) - 0.5) * 14;
       break;
   }
-  // trancos (toques na vara): a isca avança e inclina rapidamente
+  const dir = s.espelhar ? 1 : -1; // para onde a boca aponta
+  let mergulho = 0;
+  const espumas: {d: number}[] = [];
   for (const t of s.toques ?? []) {
     const d = f - Math.round(t * fps);
     if (d >= 0 && d < 14) {
       const k = Math.sin((d / 14) * Math.PI);
-      tx += (s.espelhar ? 1 : -1) * 55 * k;
-      rot += (s.espelhar ? 1 : -1) * -9 * k;
+      tx += dir * 55 * k;
+      rot += dir * -9 * k; // a boca afunda e empurra água
+      mergulho = Math.max(mergulho, k);
     }
+    if (d >= 0 && d < 30) espumas.push({d});
   }
+  const img = staticFile(s.imagem);
+  const flip = s.espelhar ? 'scaleX(-1)' : '';
+  const bocaX = s.espelhar ? larg * 0.94 : larg * 0.06;
   return (
-    <div style={{position: 'absolute', left: x, top: y, width: larg, opacity: op, transform: `translate(-50%,-50%) translate(${tx}px,${ty}px) rotate(${rot}deg) scale(${sc})`}}>
-      <Img src={staticFile(s.imagem)} style={{width: '100%', transform: s.espelhar ? 'scaleX(-1)' : undefined, filter: 'drop-shadow(0 20px 22px rgba(0,0,0,.5))'}} />
+    <div
+      style={{
+        position: 'absolute', left: x, top: y, width: larg, height: h, opacity: op,
+        transform: `translate(-50%,-50%) translate(${tx}px,${ty + mergulho * 6}px) scale(${sc})`,
+      }}
+    >
+      {sub > 0 ? (
+        <>
+          {/* reflexo: parte de cima espelhada na linha d'água */}
+          <Img src={img} style={{position: 'absolute', left: 0, top: 0, width: larg, height: h, opacity: 0.28, clipPath: `inset(0 0 ${sub * 100}% 0)`, transformOrigin: `50% ${yw}px`, transform: `${flip} scaleY(-1) rotate(${-rot}deg)`, filter: `url(#${idAgua}) blur(2px) brightness(.8)`}} />
+          {/* sombra de contato na água */}
+          <div style={{position: 'absolute', left: larg * 0.05, top: yw - 10, width: larg * 0.9, height: 34, borderRadius: '50%', background: 'rgba(0,25,30,.35)', filter: 'blur(10px)'}} />
+        </>
+      ) : null}
+      <div style={{position: 'absolute', inset: 0, transformOrigin: `50% ${yw}px`, transform: `rotate(${rot}deg)`}}>
+        {/* parte acima da água */}
+        <Img src={img} style={{position: 'absolute', left: 0, top: 0, width: larg, height: h, transform: flip, clipPath: sub > 0 ? `inset(0 0 ${sub * 100}% 0)` : undefined, filter: 'drop-shadow(0 14px 16px rgba(0,0,0,.35))'}} />
+        {/* parte submersa: azulada, translúcida e distorcida */}
+        {sub > 0 ? (
+          <Img src={img} style={{position: 'absolute', left: 0, top: 0, width: larg, height: h, transform: flip, clipPath: `inset(${(1 - sub) * 100}% 0 0 0)`, opacity: 0.55, filter: `url(#${idAgua}) saturate(.55) brightness(.75) hue-rotate(-15deg) blur(1.2px)`}} />
+        ) : null}
+      </div>
+      {sub > 0 ? (
+        <>
+          {/* anel de espuma na linha d'água */}
+          <div style={{position: 'absolute', left: larg * 0.02, top: yw - 14, width: larg * 0.96, height: 28, borderRadius: '50%', border: `3px solid rgba(255,255,255,${0.35 + 0.15 * Math.sin(f / 6)})`, filter: 'blur(1.5px)'}} />
+          {/* espuma e bolhas na boca a cada tranco */}
+          {espumas.map(({d}, i) => {
+            const k = d / 30;
+            const r = 40 + k * 170;
+            return (
+              <React.Fragment key={i}>
+                <div style={{position: 'absolute', left: bocaX - r + dir * 30 * k, top: yw - r * 0.45, width: 2 * r, height: r * 0.9, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,255,255,.85) 0%, rgba(255,255,255,.35) 45%, transparent 70%)', opacity: 1 - k, filter: 'blur(3px)'}} />
+                {Array.from({length: 9}).map((_, j) => {
+                  const a = random(`ea${idx}${i}${j}`) * Math.PI * 2;
+                  const dd = (20 + random(`ed${idx}${i}${j}`) * 120) * Math.min(1, k * 2);
+                  const rr = 6 + random(`er${idx}${i}${j}`) * 12;
+                  return <div key={j} style={{position: 'absolute', left: bocaX + Math.cos(a) * dd + dir * 20, top: yw + Math.sin(a) * dd * 0.35, width: rr, height: rr, borderRadius: '50%', border: '2px solid rgba(255,255,255,.8)', opacity: 1 - k}} />;
+                })}
+              </React.Fragment>
+            );
+          })}
+        </>
+      ) : null}
     </div>
   );
 };
@@ -367,15 +454,20 @@ const RespingoView: React.FC<{r: Respingo}> = ({r}) => {
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       {r.tempos.map((t, k) => {
         const d = frame - Math.round(t * fps);
-        if (d < 0 || d > 26) return null;
-        return Array.from({length: 18}).map((_, i) => {
-          const ang = -Math.PI / 2 + (random(`ra${k}${i}`) - 0.5) * 2.2;
-          const v = 18 + random(`rv${k}${i}`) * 22;
+        const vida = r.forte ? 34 : 26;
+        if (d < 0 || d > vida) return null;
+        const n = r.forte ? 44 : 18;
+        const domo = r.forte ? (
+          <div key={`d${k}`} style={{position: 'absolute', left: x - (120 + d * 14), top: y - (60 + d * 16) * Math.sin(Math.min(1, d / 12) * Math.PI * 0.5) * 1.6, width: 2 * (120 + d * 14), height: (60 + d * 16) * 1.2, borderRadius: '50% 50% 45% 45%', background: 'radial-gradient(ellipse at 50% 70%, rgba(255,255,255,.95) 0%, rgba(235,250,255,.7) 40%, rgba(235,250,255,0) 72%)', opacity: Math.max(0, 1 - d / vida) * 1.1, filter: 'blur(4px)'}} />
+        ) : null;
+        return [domo, ...Array.from({length: n}).map((_, i) => {
+          const ang = -Math.PI / 2 + (random(`ra${k}${i}`) - 0.5) * (r.forte ? 2.6 : 2.2);
+          const v = (r.forte ? 26 : 18) + random(`rv${k}${i}`) * (r.forte ? 34 : 22);
           const px_ = x + Math.cos(ang) * v * d;
           const py_ = y + Math.sin(ang) * v * d + 1.4 * d * d;
-          const s = 8 + random(`rs${k}${i}`) * 14;
-          return <div key={`${k}-${i}`} style={{position: 'absolute', left: px_, top: py_, width: s, height: s * 1.3, borderRadius: '50%', background: 'rgba(230,248,255,.9)', opacity: 1 - d / 26}} />;
-        });
+          const s = (r.forte ? 12 : 8) + random(`rs${k}${i}`) * (r.forte ? 26 : 14);
+          return <div key={`${k}-${i}`} style={{position: 'absolute', left: px_, top: py_, width: s, height: s * 1.3, borderRadius: '50%', background: 'rgba(230,248,255,.92)', boxShadow: '0 0 6px rgba(255,255,255,.6)', opacity: 1 - d / vida}} />;
+        })];
       })}
     </AbsoluteFill>
   );
@@ -429,15 +521,17 @@ const Legendas: React.FC<{legendas: Legenda[]}> = ({legendas}) => {
 };
 
 // ---------- cena ----------
-const CenaView: React.FC<{c: CenaDoc; primeira: boolean}> = ({c, primeira}) => {
+const CenaView: React.FC<{c: CenaDoc; primeira: boolean; idCena: number}> = ({c, primeira, idCena}) => {
   const f = useCurrentFrame();
   const op = primeira ? 1 : interpolate(f, [0, FADE], [0, 1], {extrapolateRight: 'clamp'});
+  const idAgua = `agua-${idCena}`;
   return (
     <AbsoluteFill style={{opacity: op, overflow: 'hidden'}}>
-      <Fundo c={c} />
+      <FiltroAgua id={idAgua} />
+      <Fundo c={c} idAgua={idAgua} />
       {c.raios ? <Raios /> : null}
       {(c.sprites ?? []).map((s, i) => (
-        <SpriteView key={i} s={s} idx={i} />
+        <SpriteView key={i} s={s} idx={i} idAgua={idAgua} />
       ))}
       {(c.ondas ?? []).map((o, i) => (
         <OndasView key={i} o={o} />
@@ -463,7 +557,7 @@ export const Documentario: React.FC<DocProps> = (props) => {
         const dur = Math.round(c.dur * fps) + (i < props.cenas.length - 1 ? FADE : 0);
         return (
           <Sequence key={i} from={de} durationInFrames={Math.max(1, dur)}>
-            <CenaView c={c} primeira={i === 0} />
+            <CenaView c={c} primeira={i === 0} idCena={i} />
           </Sequence>
         );
       })}

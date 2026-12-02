@@ -182,14 +182,14 @@ def mixar(falas, efeitos, musica, vol_musica, total, saida):
          "-map", "[out]", "-ac", "2", "-ar", str(SR), str(saida)])
 
 
-CAMPOS_DOC = ("kicker", "titulo", "sprites", "lupa", "ondas", "linha", "sequencia", "respingo", "bolhas", "raios", "escurecer")
+CAMPOS_DOC = ("agua", "kicker", "titulo", "sprites", "lupa", "ondas", "linha", "sequencia", "respingo", "bolhas", "raios", "escurecer")
 
 
 def publicar_imagens(valor, pub_job, slug):
     """Copia para remotion/public/jobs/<slug> toda imagem citada ("imagens/...") e reescreve o caminho."""
     if isinstance(valor, dict):
         out = {k: publicar_imagens(v, pub_job, slug) for k, v in valor.items()}
-        if "imagem" in out and isinstance(valor.get("imagem"), str) and "foco" in valor and "aspecto" not in valor:
+        if "imagem" in out and isinstance(valor.get("imagem"), str) and ("foco" in valor or "largura" in valor) and "aspecto" not in valor:
             try:
                 from PIL import Image
                 with Image.open(ROOT / valor["imagem"]) as im:

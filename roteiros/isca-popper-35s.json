@@ -1,0 +1,421 @@
+{
+  "tema": "documentario",
+  "titulo": "A isca que grita (35s)",
+  "slug": "isca-popper-35s",
+  "ideia": "Versão curta do documentário da isca popper, com a isca dentro da água em todas as cenas de superfície. Base: pesquisas/isca-popper.md",
+  "voz": {
+    "velocidade": 1.0
+  },
+  "musica": "ambiente",
+  "volume_musica": 0.24,
+  "cenas": [
+    {
+      "fala": "Essa isca não nada. Ela *grita*. E o peixe escuta.",
+      "descricao": "Rio ao amanhecer; o popper boiando dá dois trancos com espuma",
+      "imagem": "imagens/popper/rio-1.png",
+      "agua": 52,
+      "camera": "zoom_in",
+      "kicker": "você sabia?",
+      "titulo": "A isca que *grita*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            52,
+            66
+          ],
+          "largura": 560,
+          "agua": 0.32,
+          "anim": "boiar",
+          "toques": [
+            1.2,
+            2.4
+          ]
+        }
+      ],
+      "ondas": [
+        {
+          "pos": [
+            28,
+            68
+          ],
+          "tipo": "agua",
+          "intervalo": 1.2,
+          "inicio": 1.2
+        }
+      ],
+      "respingo": {
+        "pos": [
+          27,
+          67
+        ],
+        "tempos": [
+          1.2,
+          2.4
+        ]
+      },
+      "sfx": [
+        {
+          "som": "agua",
+          "quando": "inicio",
+          "volume": 0.35
+        },
+        {
+          "som": "ploc",
+          "quando": 1.2
+        },
+        {
+          "som": "ploc",
+          "quando": 2.4
+        }
+      ]
+    },
+    {
+      "fala": "O segredo é a boca *côncava*: a cada toque, ela joga água pra frente e faz o ploc.",
+      "descricao": "Isca grande na água; lupa mostra a boca côncava; trancos com espuma",
+      "imagem": "imagens/popper/fundo-1.png",
+      "agua": 50,
+      "camera": "zoom_in",
+      "kicker": "o segredo",
+      "titulo": "Boca *côncava*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            52,
+            58
+          ],
+          "largura": 860,
+          "agua": 0.32,
+          "anim": "boiar",
+          "toques": [
+            2.2,
+            4.1
+          ]
+        }
+      ],
+      "lupa": {
+        "imagem": "imagens/produtos/popper.png",
+        "foco": [
+          7,
+          58
+        ],
+        "zoom": 2.4,
+        "pos": [
+          68,
+          35
+        ],
+        "raio": 170,
+        "alvo": [
+          16,
+          58
+        ],
+        "inicio": 0.6
+      },
+      "respingo": {
+        "pos": [
+          16,
+          59
+        ],
+        "tempos": [
+          2.2,
+          4.1
+        ]
+      },
+      "ondas": [
+        {
+          "pos": [
+            16,
+            61
+          ],
+          "tipo": "agua",
+          "intervalo": 1.0,
+          "inicio": 2.2
+        }
+      ],
+      "sfx": [
+        {
+          "som": "ploc",
+          "quando": 2.2
+        },
+        {
+          "som": "ploc",
+          "quando": 4.1
+        }
+      ]
+    },
+    {
+      "fala": "Lá embaixo, o peixe sente isso pelo ouvido e pela *linha lateral*, um sensor que capta o movimento da água.",
+      "descricao": "Vista submersa: a isca na superfície faz trancos; ondas sonoras descem até a cabeça do peixe e a linha lateral brilha",
+      "imagem": "imagens/popper/peixe-3.png",
+      "camera": "zoom_in",
+      "kicker": "ciência",
+      "titulo": "Ouvido e *linha lateral*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            74,
+            31
+          ],
+          "largura": 300,
+          "agua": 0.32,
+          "anim": "boiar",
+          "toques": [
+            0.5,
+            1.8
+          ]
+        }
+      ],
+      "respingo": {
+        "pos": [
+          65,
+          31
+        ],
+        "tempos": [
+          0.5,
+          1.8
+        ]
+      },
+      "ondas": [
+        {
+          "pos": [
+            70,
+            34
+          ],
+          "tipo": "som",
+          "direcao": 1.75,
+          "intervalo": 1.0,
+          "cor": "rgba(255,200,120,.9)",
+          "inicio": 0.5
+        }
+      ],
+      "linha": {
+        "pontos": [
+          [
+            63,
+            50
+          ],
+          [
+            52,
+            47.6
+          ],
+          [
+            41,
+            45.8
+          ],
+          [
+            30,
+            44.6
+          ],
+          [
+            19,
+            44
+          ]
+        ],
+        "inicio": 2.4,
+        "dur": 1.4
+      },
+      "raios": true,
+      "sfx": [
+        {
+          "som": "ploc",
+          "quando": 0.5,
+          "volume": 0.5
+        },
+        {
+          "som": "ploc",
+          "quando": 1.8,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "fala": "Toque curto, ploc… e pausa. O ataque costuma vir na *pausa*.",
+      "descricao": "Isca na água alternando trancos e pausas; texto TOQUE / PAUSA",
+      "imagem": "imagens/popper/superficie-1.png",
+      "agua": 56,
+      "camera": "zoom_in",
+      "kicker": "como usar",
+      "titulo": "Toque e *pausa*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            53,
+            66
+          ],
+          "largura": 560,
+          "agua": 0.32,
+          "anim": "boiar",
+          "toques": [
+            0.6,
+            2.4
+          ]
+        }
+      ],
+      "respingo": {
+        "pos": [
+          28,
+          67
+        ],
+        "tempos": [
+          0.6,
+          2.4
+        ]
+      },
+      "ondas": [
+        {
+          "pos": [
+            29,
+            68
+          ],
+          "tipo": "agua",
+          "intervalo": 0.9,
+          "inicio": 0.6
+        }
+      ],
+      "sequencia": {
+        "textos": [
+          "TOQUE",
+          "PAUSA",
+          "TOQUE",
+          "PAUSA"
+        ],
+        "inicio": 0.6,
+        "intervalo": 0.9,
+        "pos": [
+          50,
+          47
+        ],
+        "tamanho": 110
+      },
+      "sfx": [
+        {
+          "som": "ploc",
+          "quando": 0.6
+        },
+        {
+          "som": "ploc",
+          "quando": 2.4
+        }
+      ]
+    },
+    {
+      "fala": "Viu a explosão? Não fisga! Espera um ou dois segundos, sente o peso… e *aí sim*.",
+      "descricao": "Explosão de água em cima da isca; contagem 1… 2… FISGA!",
+      "imagem": "imagens/popper/superficie-1.png",
+      "agua": 56,
+      "camera": "zoom_in",
+      "kicker": "erro número 1",
+      "titulo": "Não fisga *ainda*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            53,
+            66
+          ],
+          "largura": 560,
+          "agua": 0.32,
+          "anim": "boiar",
+          "toques": [
+            0.55,
+            0.75,
+            0.95,
+            1.15
+          ]
+        }
+      ],
+      "respingo": {
+        "pos": [
+          47,
+          66
+        ],
+        "tempos": [
+          0.55,
+          0.95
+        ],
+        "forte": true
+      },
+      "ondas": [
+        {
+          "pos": [
+            47,
+            68
+          ],
+          "tipo": "agua",
+          "intervalo": 0.5,
+          "inicio": 0.55
+        },
+        {
+          "pos": [
+            47,
+            68
+          ],
+          "tipo": "agua",
+          "intervalo": 0.8,
+          "inicio": 0.55
+        }
+      ],
+      "sequencia": {
+        "textos": [
+          "1…",
+          "2…",
+          "FISGA!"
+        ],
+        "inicio": 2.4,
+        "intervalo": 0.9,
+        "pos": [
+          50,
+          47
+        ],
+        "tamanho": 150
+      },
+      "sfx": [
+        {
+          "som": "splash",
+          "quando": 0.55
+        },
+        {
+          "som": "ding",
+          "quando": 4.2,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "fala": "Clássica pro *tucunaré*, no amanhecer e no fim de tarde. Salva esse vídeo pra próxima pescaria.",
+      "descricao": "Galhada no rio ao pôr do sol; a isca boiando calma",
+      "imagem": "imagens/popper/galhada-1.png",
+      "agua": 57,
+      "camera": "pan_direita",
+      "kicker": "quando e onde",
+      "titulo": "Amanhecer e *fim de tarde*",
+      "sprites": [
+        {
+          "imagem": "imagens/produtos/popper.png",
+          "pos": [
+            50,
+            67
+          ],
+          "largura": 430,
+          "agua": 0.32,
+          "anim": "boiar"
+        }
+      ],
+      "ondas": [
+        {
+          "pos": [
+            50,
+            69
+          ],
+          "tipo": "agua",
+          "intervalo": 2.0,
+          "cor": "rgba(255,230,180,.5)"
+        }
+      ],
+      "pausa": 1.0
+    }
+  ]
+}
