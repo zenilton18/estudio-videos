@@ -1,0 +1,16 @@
+{
+  "nicho": "pesca (loja de produtos de pesca)",
+  "logo": null,
+  "mencionar_plataformas": false,
+  "chamada_final_opcoes": [
+    "Segue pra mais dicas de pesca.",
+    "Salva esse vídeo pra próxima pescaria.",
+    "Manda pro seu parceiro de pesca."
+  ],
+  "regras": [
+    "O mesmo vídeo é postado em TikTok, Shopee e Mercado Livre: nunca citar nenhuma plataforma, loja, link ou 'link na bio'.",
+    "Sem logo e sem nome de marca no vídeo.",
+    "Chamada final neutra (seguir, salvar, compartilhar).",
+    "Conteúdo educativo com dados reais e fonte verificada; nada de prometer o que um produto não faz."
+  ]
+}

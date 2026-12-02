@@ -8,3 +8,4 @@ Projeto de produção automatizada de memes em vídeo vertical. Leia `README.md`
 - Mudanças visuais: `remotion/src/Meme.tsx` (+ `tipos.ts`). Valide com `npx --prefix remotion tsc -p remotion` e re-renderize um roteiro para conferir frames.
 - Regras do usuário: só ferramentas gratuitas/open source e processamento local; nada de serviço pago ou API com créditos sem autorização; não substituir ferramentas existentes sem perguntar; nunca dizer que algo foi instalado sem testar.
 - Não usar rosto/voz de pessoas reais (deepfake); sátira com personagens inventados.
+- **Marca** (`marca/marca.json`): o mesmo vídeo vai para TikTok, Shopee e Mercado Livre → **nunca** citar plataforma, loja, link ou "link na bio"; sem logo; chamada final neutra (seguir/salvar/compartilhar).
