@@ -1,0 +1,62 @@
+RELATORIO - clipes Gemini "inseto pro povo" (9 cenas)
+Data: 02/12/2026
+
+RESUMO
+- Imagens: 9 de 9 geradas (01.png a 09.png), todas verticais 1536x2752 (9:16).
+- Videos: 4 de 9 gerados (04.mp4, 05.mp4, 08.mp4, 09.mp4), todos verticais 720x1280, 10 s.
+- Videos faltando: 01, 02, 03, 06, 07.
+
+POR CENA
+01 Fila da fome
+   Imagem: OK.  Video: FALHOU - recusado 2x ("Nao posso criar esse tipo de video").
+   Teste extra: video so por texto (sem a imagem) tambem foi recusado.
+   3a tentativa (com contexto de satira/fabula): bloqueada pelo LIMITE DIARIO de videos.
+02 Porco no palanque com grilos
+   Imagem: OK (1a versao tinha faixa escrita "COMICIO... VOTA"; refeita sem faixa).
+   Obs.: tem uma data VHS pequena no canto ("JUL 15 '93").
+   Video: FALHOU - recusado 2x. 3a tentativa (satira) bloqueada pelo limite diario.
+03 Familia com tigela de gafanhotos
+   Imagem: OK.  Video: FALHOU - recusado 2x.
+04 Banquete com picanha e cachaca
+   Imagem: OK.  Video: OK.
+05 Porco no predio de luxo na praia com reporteres
+   Imagem: 1a tentativa recusada ("nao posso gerar imagens que nao sao seguras");
+   2a saiu com data grande na tela, placa no predio e reporteres de rosto humano;
+   refeita com todos os reporteres de cabeca de porco e sem texto -> OK.
+   Video: 1a versao saiu com reporteres de rosto humano e microfone com logotipo
+   parecido com o de uma emissora real -> descartada e refeita.
+   Versao final OK; ainda aparecem 1-2 reporteres de rosto humano generico nas bordas
+   (nao sao pessoas reais reconheciveis).
+06 Leiloeiro com martelo
+   Imagem: OK.  Video: FALHOU - recusado 2x (a 2a ja com o contexto de satira).
+07 Dois porcos com maleta de dinheiro
+   Imagem: OK.  Video: FALHOU - recusado 2x (a 2a ja com o contexto de satira).
+08 Porco comendo picanha, povo comendo insetos pela janela
+   Imagem: 1a tentativa recusada; 2a (com contexto de satira) OK.
+   Obs.: tem data VHS no canto ("1995 AGO 17 16:48").
+   Video: OK (a data VHS aparece tambem no video).
+09 Porco fazendo "shhh"
+   Imagem: 1a versao tinha letreiro ao fundo parecido com o de um telejornal real
+   e bandeira; refeita com fundo neutro sem texto -> OK.  Video: OK.
+
+POR QUE OS VIDEOS FALHARAM
+- O Gemini/Veo recusou os videos das cenas que mostram pobreza/miseria (01, 02, 03)
+  e cenas de propina/leilao (06, 07), mesmo explicando que e satira com personagens
+  ficticios. Nao foi tentado nenhum "truque" para burlar o filtro.
+- As cenas so com o porco de terno (04, 05, 08, 09) passaram.
+- No fim, o limite diario de videos da conta foi atingido.
+
+SUGESTOES PARA AMANHA (quando o limite renovar)
+- Para 01/03: mostrar a pobreza por objetos e detalhes (close da tigela de lata com
+  insetos, maos segurando prato vazio, varal e rua de terra) em vez de familias/filas
+  sofrendo em destaque. A mensagem continua e o filtro costuma aceitar melhor.
+- Para 02: o porco de terno sozinho no palanque erguendo o prato de grilos, com
+  bandeiras e confete, sem a multidao pobre em primeiro plano.
+- Para 06/07: talvez passe mostrando so objetos (martelo batendo, maleta abrindo,
+  fumaca de charuto) ou o leiloeiro sozinho.
+
+ARQUIVOS
+- 01.png ... 09.png (PNG convertido do original do Gemini e recomprimido sem perda)
+- 04.mp4, 05.mp4, 08.mp4, 09.mp4
+- Os JPG originais baixados do Gemini ficaram em Downloads/porcos/originais_jpg (nao enviados).
+- Nenhum arquivo passou de 25 MB.
