@@ -80,7 +80,7 @@ def texto_filtro(tmp, nome, texto, pos, tamanho=120):
         f.write(texto)
     y = {"topo": "h*0.10", "meio": "(h-text_h)/2", "baixo": "h*0.72"}.get(pos, "h*0.72")
     return (f",drawtext=fontfile={FONTE}:textfile={arq}:fontsize={tamanho}:fontcolor=white:"
-            f"borderw=7:bordercolor=black:line_spacing=12:x=(w-text_w)/2:y={y}")
+            f"borderw=7:bordercolor=black:line_spacing=12:text_align=C:x=(w-text_w)/2:y={y}")
 
 
 def main():
@@ -155,7 +155,7 @@ def main():
                     f"loudnorm=I=-14:TP=-1.5:LRA=11[a]", "-map", "[v]", "-map", "[a]", "-c:a", "aac", "-b:a", "192k"]
         else:
             cmd += ["-vf", f"null{filtro}", "-an"]
-        cmd += ["-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+        cmd += ["-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p",
                 "-movflags", "+faststart", saida]
         run(cmd)
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(min(1.0, total / 2)), "-i", saida, "-frames:v", "1",
