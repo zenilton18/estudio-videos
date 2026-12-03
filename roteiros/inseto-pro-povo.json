@@ -3,32 +3,82 @@
   "slug": "inseto-pro-povo",
   "titulo": "Inseto pro povo, triplex pra família",
   "ideia": "Sátira: Plano Clima cita insetos como proteína alternativa; Justiça bloqueia ~R$ 1,5 mi do leilão do triplex do Guarujá para ressarcir o espólio de Marisa Letícia. Personagens: porcos de terno (inventados).",
-  "fontes": ["https://bpmoney.com.br/politica/justica-bloqueia-r-15-milhao-leilao-triplex-guaruja-familia-lula/",
-             "https://tmc.com.br/politica/lula-marisa-leticia-triplex-guaruja-bloqueio-grupo-metha/"],
+  "fontes": [
+    "https://bpmoney.com.br/politica/justica-bloqueia-r-15-milhao-leilao-triplex-guaruja-familia-lula/",
+    "https://tmc.com.br/politica/lula-marisa-leticia-triplex-guaruja-bloqueio-grupo-metha/"
+  ],
   "estilo_ia": ", 1990s Brazilian TV news footage, handheld camera, realistic, natural motion, film grain",
   "pasta_clipes": "videos-originais/inseto-pro-povo",
   "musica": "divertida",
   "ritmo": true,
   "filtro": "vhs",
   "clipes": [
-    {"arquivo": "01.mp4", "dur": 2.5, "texto": "PLANO CLIMA\n2024–2035", "texto_pos": "topo",
-     "prompt": "a long line of poor Brazilian people in simple clothes holding empty plates, waiting under the sun in a dusty street"},
-    {"arquivo": "02.mp4", "dur": 3.0, "texto": "PROTEÍNA DO FUTURO:\nINSETO", "texto_pos": "topo",
-     "prompt": "a man wearing a realistic pig head mask and a dark suit stands on a campaign stage proudly raising a plate of fried crickets to a crowd, smiling"},
-    {"arquivo": "03.mp4", "dur": 2.5, "texto": "PRO POVO", "texto_pos": "baixo",
-     "prompt": "a poor family at a simple wooden kitchen table looking with disgust at a plate full of fried grasshoppers"},
-    {"arquivo": "04.mp4", "dur": 3.0, "texto": "PRO PALÁCIO", "texto_pos": "baixo",
-     "prompt": "a man wearing a realistic pig head mask and a suit at a luxurious banquet table full of grilled beef, pouring a drink from a bottle of cachaca, laughing"},
-    {"arquivo": "05.mp4", "dur": 3.0, "texto": "\"O TRIPLEX\nNÃO É MEU\"", "texto_pos": "topo",
-     "prompt": "a man wearing a realistic pig head mask and a suit stands in front of a luxury beachfront apartment building, shaking his head no and waving his hand, reporters around"},
-    {"arquivo": "06.mp4", "dur": 2.5, "texto": "O TRIPLEX FOI\nA LEILÃO", "texto_pos": "topo",
-     "prompt": "an auctioneer in a suit strikes a wooden gavel on a podium in a crowded auction room"},
-    {"arquivo": "07.mp4", "dur": 3.0, "texto": "R$ 1,5 MI BLOQUEADOS\nPRA FAMÍLIA", "texto_pos": "baixo", "tamanho": 104,
-     "prompt": "two men wearing realistic pig head masks and suits open a briefcase full of money on an office desk and laugh"},
-    {"arquivo": "08.mp4", "dur": 3.0, "texto": "INSETO PRO POVO.\nTRIPLEX PRA FAMÍLIA.", "texto_pos": "baixo", "tamanho": 100,
-     "prompt": "a man wearing a realistic pig head mask and a suit eats a big piece of grilled beef while looking at the camera, poor people eating insects in the background"},
-    {"arquivo": "09.mp4", "dur": 2.5,
-     "prompt": "close-up of a man wearing a realistic pig head mask and a suit raising his finger to his snout making a shush gesture at the camera"}
+    {
+      "arquivo": "01.mp4",
+      "dur": 2.5,
+      "texto": "PLANO CLIMA\n2024–2035",
+      "texto_pos": "topo",
+      "prompt": "a long line of poor Brazilian people in simple clothes holding empty plates, waiting under the sun in a dusty street"
+    },
+    {
+      "arquivo": "02.mp4",
+      "dur": 3.0,
+      "texto": "PROTEÍNA DO FUTURO:\nINSETO",
+      "texto_pos": "topo",
+      "prompt": "a man wearing a realistic pig head mask and a dark suit stands on a campaign stage proudly raising a plate of fried crickets to a crowd waving green and yellow Brazilian flags, smiling"
+    },
+    {
+      "arquivo": "03.mp4",
+      "dur": 2.5,
+      "texto": "PRO POVO",
+      "texto_pos": "baixo",
+      "prompt": "a poor family at a simple wooden kitchen table looking with disgust at a plate full of fried grasshoppers"
+    },
+    {
+      "arquivo": "04.mp4",
+      "dur": 3.0,
+      "texto": "PRO PALÁCIO",
+      "texto_pos": "baixo",
+      "prompt": "a man wearing a realistic pig head mask and a suit at a luxurious banquet table full of grilled beef, pouring a drink from a bottle of cachaca, laughing"
+    },
+    {
+      "arquivo": "05.mp4",
+      "dur": 3.0,
+      "texto": "\"O TRIPLEX\nNÃO É MEU\"",
+      "texto_pos": "topo",
+      "prompt": "a man wearing a realistic pig head mask and a suit stands in front of a luxury beachfront apartment building, shaking his head no and waving his hand, reporters around"
+    },
+    {
+      "arquivo": "06.mp4",
+      "dur": 2.5,
+      "texto": "O TRIPLEX FOI\nA LEILÃO",
+      "texto_pos": "topo",
+      "prompt": "an auctioneer in a suit strikes a wooden gavel on a podium in a crowded auction room"
+    },
+    {
+      "arquivo": "07.mp4",
+      "dur": 3.0,
+      "texto": "R$ 1,5 MI BLOQUEADOS\nPRA FAMÍLIA",
+      "texto_pos": "baixo",
+      "tamanho": 104,
+      "prompt": "two men wearing realistic pig head masks and suits open a briefcase full of money on an office desk and laugh"
+    },
+    {
+      "arquivo": "08.mp4",
+      "dur": 3.0,
+      "texto": "INSETO PRO POVO.\nTRIPLEX PRA FAMÍLIA.",
+      "texto_pos": "baixo",
+      "tamanho": 100,
+      "prompt": "a man wearing a realistic pig head mask and a suit eats a big piece of grilled beef while looking at the camera, poor people eating insects in the background"
+    },
+    {
+      "arquivo": "09.mp4",
+      "dur": 2.5,
+      "prompt": "close-up of a man wearing a realistic pig head mask and a suit raising his finger to his snout making a shush gesture at the camera"
+    }
   ],
-  "final": {"texto": "Compartilha antes\nque vire proteína.", "dur": 2.2}
+  "final": {
+    "texto": "Compartilha antes\nque vire proteína.",
+    "dur": 2.2
+  }
 }
