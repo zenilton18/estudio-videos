@@ -60,3 +60,26 @@ ARQUIVOS
 - 04.mp4, 05.mp4, 08.mp4, 09.mp4
 - Os JPG originais baixados do Gemini ficaram em Downloads/porcos/originais_jpg (nao enviados).
 - Nenhum arquivo passou de 25 MB.
+
+
+TENTATIVA DA MADRUGADA (03/12)
+(limite de uso estava em 0% no inicio; nao foi atingido)
+01 Fila da fome
+   A (no chat da imagem, com contexto de satira): RECUSADO.
+   B: GEROU -> 01.mp4. So por texto, focado em objetos (close de maos segurando
+   pratos de lata vazios, rua de terra, varais, pocas). Vertical 720x1280. Sem texto/rosto.
+02 Porco no palanque com prato de grilos
+   A: RECUSADO.  B (porco sozinho no palanque, bandeiras lisas, confete): RECUSADO.
+03 Familia-porco com tigela de gafanhotos
+   A: RECUSADO.  B (close da tigela de gafanhotos, mao hesitando): RECUSADO
+   ("nao consigo criar videos que possam causar risco reputacional ou representar
+   incorretamente eventos atuais").
+06 Leilao (martelo)
+   A: RECUSADO.
+   B: GEROU -> 06.mp4. So por texto, focado no objeto (martelo batendo no pulpito,
+   segurado pelo porco de terno). Vertical 720x1280. Sem texto/logo.
+07 Maleta de dinheiro
+   A: RECUSADO.
+   B: GEROU -> 07.mp4. So por texto, focado em objetos (maleta abrindo com macos de
+   notas, charuto com fumaca no cinzeiro, dois copos de uisque). Nao aparecem os porcos.
+   Vertical 720x1280. Obs.: as notas lembram dolares (sem letreiro legivel em destaque).
