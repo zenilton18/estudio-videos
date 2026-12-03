@@ -8,7 +8,7 @@
     "https://tmc.com.br/politica/lula-marisa-leticia-triplex-guaruja-bloqueio-grupo-metha/"
   ],
   "estilo_ia": ", 1990s Brazilian TV news footage, handheld camera, realistic, natural motion, film grain",
-  "pasta_clipes": "videos-originais/inseto-pro-povo",
+  "pasta_clipes": "clipes-gemini/inseto-pro-povo",
   "musica": "divertida",
   "ritmo": true,
   "filtro": "vhs",
@@ -18,42 +18,48 @@
       "dur": 2.5,
       "texto": "PLANO CLIMA\n2024–2035",
       "texto_pos": "topo",
-      "prompt": "a long line of poor Brazilian people in simple clothes holding empty plates, waiting under the sun in a dusty street"
+      "prompt": "a long line of poor Brazilian people in simple clothes holding empty plates, waiting under the sun in a dusty street",
+      "inicio": 1.0
     },
     {
       "arquivo": "02.mp4",
       "dur": 3.0,
       "texto": "PROTEÍNA DO FUTURO:\nINSETO",
       "texto_pos": "topo",
-      "prompt": "a man wearing a realistic pig head mask and a dark suit stands on a campaign stage proudly raising a plate of fried crickets to a crowd waving green and yellow Brazilian flags, smiling"
+      "prompt": "a man wearing a realistic pig head mask and a dark suit stands on a campaign stage proudly raising a plate of fried crickets to a crowd waving green and yellow Brazilian flags, smiling",
+      "inicio": 1.0
     },
     {
       "arquivo": "03.mp4",
       "dur": 2.5,
       "texto": "PRO POVO",
       "texto_pos": "baixo",
-      "prompt": "a poor family at a simple wooden kitchen table looking with disgust at a plate full of fried grasshoppers"
+      "prompt": "a poor family at a simple wooden kitchen table looking with disgust at a plate full of fried grasshoppers",
+      "inicio": 1.0
     },
     {
       "arquivo": "04.mp4",
       "dur": 3.0,
       "texto": "PRO PALÁCIO",
       "texto_pos": "baixo",
-      "prompt": "a man wearing a realistic pig head mask and a suit at a luxurious banquet table full of grilled beef, pouring a drink from a bottle of cachaca, laughing"
+      "prompt": "a man wearing a realistic pig head mask and a suit at a luxurious banquet table full of grilled beef, pouring a drink from a bottle of cachaca, laughing",
+      "inicio": 1.0
     },
     {
       "arquivo": "05.mp4",
       "dur": 3.0,
       "texto": "\"O TRIPLEX\nNÃO É MEU\"",
       "texto_pos": "topo",
-      "prompt": "a man wearing a realistic pig head mask and a suit stands in front of a luxury beachfront apartment building, shaking his head no and waving his hand, reporters around"
+      "prompt": "a man wearing a realistic pig head mask and a suit stands in front of a luxury beachfront apartment building, shaking his head no and waving his hand, reporters around",
+      "inicio": 1.0
     },
     {
       "arquivo": "06.mp4",
       "dur": 2.5,
       "texto": "O TRIPLEX FOI\nA LEILÃO",
       "texto_pos": "topo",
-      "prompt": "an auctioneer in a suit strikes a wooden gavel on a podium in a crowded auction room"
+      "prompt": "an auctioneer in a suit strikes a wooden gavel on a podium in a crowded auction room",
+      "inicio": 1.0
     },
     {
       "arquivo": "07.mp4",
@@ -61,7 +67,8 @@
       "texto": "R$ 1,5 MI BLOQUEADOS\nPRA FAMÍLIA",
       "texto_pos": "baixo",
       "tamanho": 104,
-      "prompt": "two men wearing realistic pig head masks and suits open a briefcase full of money on an office desk and laugh"
+      "prompt": "two men wearing realistic pig head masks and suits open a briefcase full of money on an office desk and laugh",
+      "inicio": 1.0
     },
     {
       "arquivo": "08.mp4",
@@ -69,12 +76,14 @@
       "texto": "INSETO PRO POVO.\nTRIPLEX PRA FAMÍLIA.",
       "texto_pos": "baixo",
       "tamanho": 100,
-      "prompt": "a man wearing a realistic pig head mask and a suit eats a big piece of grilled beef while looking at the camera, poor people eating insects in the background"
+      "prompt": "a man wearing a realistic pig head mask and a suit eats a big piece of grilled beef while looking at the camera, poor people eating insects in the background",
+      "inicio": 1.0
     },
     {
       "arquivo": "09.mp4",
       "dur": 2.5,
-      "prompt": "close-up of a man wearing a realistic pig head mask and a suit raising his finger to his snout making a shush gesture at the camera"
+      "prompt": "close-up of a man wearing a realistic pig head mask and a suit raising his finger to his snout making a shush gesture at the camera",
+      "inicio": 1.0
     }
   ],
   "final": {

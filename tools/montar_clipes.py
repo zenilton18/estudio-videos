@@ -37,6 +37,18 @@ def caminho(p, base=""):
     sys.exit(f"arquivo não encontrado: {p}")
 
 
+def achar_clipe(arq, base):
+    """Usa o vídeo; se faltar, a imagem de mesmo nome (.png/.jpg) com zoom lento."""
+    raiz = os.path.splitext(arq)[0]
+    for cand in (arq, raiz + ".png", raiz + ".jpg", raiz + ".jpeg", raiz + ".webp"):
+        for c in (os.path.join(base, cand), os.path.join(RAIZ, base, cand), cand):
+            if os.path.exists(c):
+                if cand != arq:
+                    print(f"  {arq} não encontrado, usando imagem {cand}")
+                return c
+    sys.exit(f"arquivo não encontrado: {arq} (nem imagem de mesmo nome)")
+
+
 def batidas(musica):
     """Retorna (primeira_batida, periodo) estimados por autocorrelação do fluxo de energia."""
     sr, hop = 22050, 512
@@ -104,7 +116,8 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         segs = []
         for i, (c, d) in enumerate(zip(clipes, durs)):
-            src = caminho(c["arquivo"], base)
+            src = achar_clipe(c["arquivo"], base)
+            imagem = src.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
             vel = float(c.get("velocidade", 1.0))
             ini = float(c.get("inicio", 0))
             vf = (f"setpts=PTS/{vel},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
@@ -114,7 +127,8 @@ def main():
             if c.get("texto"):
                 vf += texto_filtro(tmp, f"t{i}", c["texto"], c.get("texto_pos", "baixo"), c.get("tamanho", 120))
             seg = os.path.join(tmp, f"s{i:03d}.mp4")
-            run(["ffmpeg", "-v", "error", "-y", "-ss", str(ini), "-i", src, "-t", f"{d:.3f}", "-vf", vf,
+            entrada = ["-loop", "1", "-framerate", str(FPS), "-i", src] if imagem else ["-ss", str(ini), "-i", src]
+            run(["ffmpeg", "-v", "error", "-y", *entrada, "-t", f"{d:.3f}", "-vf", vf,
                  "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", seg])
             segs.append(seg)
             print(f"clipe {i + 1}/{len(clipes)}  {d:.2f}s  {os.path.basename(src)}")
