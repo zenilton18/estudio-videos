@@ -18,3 +18,4 @@ assets/music/*.wav
 imagens/teste-ia/
 comparacao-vozes.mp3
 imagens/**/_descartes/
+__pycache__/
