@@ -19,7 +19,7 @@
       "texto": "PLANO CLIMA\n2024–2035",
       "texto_pos": "topo",
       "prompt": "a long line of poor Brazilian people in simple clothes holding empty plates, waiting under the sun in a dusty street",
-      "inicio": 0
+      "inicio": 1.0
     },
     {
       "arquivo": "02.mp4",
@@ -59,7 +59,7 @@
       "texto": "O TRIPLEX FOI\nA LEILÃO",
       "texto_pos": "topo",
       "prompt": "an auctioneer in a suit strikes a wooden gavel on a podium in a crowded auction room",
-      "inicio": 0
+      "inicio": 3.0
     },
     {
       "arquivo": "07.mp4",
@@ -68,7 +68,7 @@
       "texto_pos": "baixo",
       "tamanho": 104,
       "prompt": "two men wearing realistic pig head masks and suits open a briefcase full of money on an office desk and laugh",
-      "inicio": 0
+      "inicio": 2.0
     },
     {
       "arquivo": "08.mp4",
