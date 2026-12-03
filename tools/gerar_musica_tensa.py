@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Músicas tensas/assustadoras sintetizadas (numpy), sem direitos autorais.
 
-uso: python3 tools/gerar_musica_tensa.py [duracao_s]  -> assets/music/{guerra,caixinha,montanha}.wav
+uso: python3 tools/gerar_musica_tensa.py [duracao_s]  -> assets/music/{guerra,caixinha,montanha,postpunk}.wav
 "Na Gruta do Rei da Montanha" (Grieg, 1875) é domínio público; o arranjo é gerado aqui.
 """
 import os, sys, wave
@@ -112,8 +112,60 @@ def montanha(d):
     return reverb(x + drone, 1.5, 0.3)
 
 
+def postpunk(d):
+    """Post-punk/coldwave anos 80 original: bateria eletrônica seca, baixo em colcheias, teclado frio."""
+    tt = t(d); n = len(tt)
+    bpm = 126; b = 60 / bpm; e = b / 2
+    x = np.zeros(n); bat = np.zeros(n)
+
+    def put(buf, k, som):
+        j = int(k * SR)
+        if j < n:
+            buf[j:j + len(som)] += som[: n - j]
+
+    s = np.arange(int(0.35 * SR)) / SR
+    bumbo = np.sin(2 * np.pi * (48 + 90 * np.exp(-s * 30)) * s) * np.exp(-s * 9)
+    caixa = (rng.standard_normal(len(s)) * np.exp(-s * 16) + np.sin(2 * np.pi * 190 * s) * np.exp(-s * 20)) * 0.6
+    ch = lowpass_fft(rng.standard_normal(int(0.05 * SR)), 9000)
+    ch = (ch - lowpass_fft(ch, 6000)) * np.exp(-np.arange(len(ch)) / SR * 80) * 1.5
+    prog = [-10, -14, -7, -12]  # Si m, Sol, Ré, Lá (i-VI-III-VII)
+    k = 0.0; passo = 0
+    while k < d:
+        compasso = int(k / (4 * b)); raiz = prog[compasso % 4]
+        if passo % 8 in (0, 4): put(bat, k, bumbo)
+        if passo % 8 in (2, 6): put(bat, k, caixa)
+        put(bat, k, ch * (0.6 if passo % 2 else 1))
+        f = nota(raiz - 24)
+        L = int(e * SR * 0.95); ss = np.arange(L) / SR
+        baixo = sum(np.sign(np.sin(2 * np.pi * f * dt * ss)) for dt in (1, 1.006)) * 0.35 * np.exp(-ss * 4)
+        put(x, k, baixo)
+        k += e; passo += 1
+    x = lowpass_fft(x, 700)
+    # teclado: acordes menores longos, desafinados
+    pad = np.zeros(n)
+    for c in range(int(d / (4 * b)) + 1):
+        raiz = prog[c % 4]; maior = c % 4 in (1, 2, 3)
+        L = int(4 * b * SR); ss = np.arange(L) / SR
+        som = sum(np.sign(np.sin(2 * np.pi * nota(raiz + iv - 12) * dt * ss))
+                  for iv in (0, 4 if maior else 3, 7) for dt in (0.997, 1.003))
+        som *= np.minimum(1, ss * 3) * np.minimum(1, (L / SR - ss) * 4) * 0.08
+        put(pad, c * 4 * b, som)
+    pad = lowpass_fft(pad, 1500)
+    # melodia simples e original, entra no 3º compasso
+    mel = [7, None, 5, 3, 2, None, 3, None, 5, None, 3, 2, 0, None, None, None]
+    lead = np.zeros(n); k = 8 * b; i = 0
+    while k < d:
+        m = mel[i % len(mel)]; i += 1
+        if m is not None:
+            L = int(e * 1.8 * SR); ss = np.arange(L) / SR
+            put(lead, k, np.sin(2 * np.pi * nota(-10 + m) * ss + 0.6 * np.sin(2 * np.pi * 5 * ss)) * np.exp(-ss * 3) * 0.25)
+        k += e
+    return reverb(x + pad + lead, 1.6, 0.35) + reverb(bat, 0.6, 0.15) * 0.9
+
+
 if __name__ == "__main__":
     d = float(sys.argv[1]) if len(sys.argv) > 1 else 30
     salvar(guerra(d), "guerra")
     salvar(caixinha(d), "caixinha")
     salvar(montanha(d), "montanha")
+    salvar(postpunk(d), "postpunk")

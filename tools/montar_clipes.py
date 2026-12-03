@@ -99,6 +99,8 @@ def main():
     durs = [float(c.get("dur", 2.5)) for c in clipes]
     if r.get("ritmo") and musica:
         b0, p = batidas(musica)
+        if r.get("bpm"):  # BPM conhecido (ex.: música gerada por nós) — mais confiável que a detecção
+            p = 60 / float(r["bpm"]); b0 = b0 % p
         print(f"ritmo: {60 / p:.0f} BPM, 1ª batida {b0:.2f}s")
         # cada corte vai para a batida mais próxima do tempo pedido (mínimo 1 batida por clipe)
         cortes, alvo, ant = [], 0.0, 0.0

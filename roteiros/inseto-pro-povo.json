@@ -9,7 +9,7 @@
   ],
   "estilo_ia": ", 1990s Brazilian TV news footage, handheld camera, realistic, natural motion, film grain",
   "pasta_clipes": "clipes-gemini/inseto-pro-povo",
-  "musica": "divertida",
+  "musica": "postpunk",
   "ritmo": true,
   "filtro": "vhs",
   "clipes": [
@@ -89,5 +89,7 @@
   "final": {
     "texto": "Compartilha antes\nque vire proteína.",
     "dur": 2.2
-  }
+  },
+  "volume_musica": 1.0,
+  "bpm": 126
 }
